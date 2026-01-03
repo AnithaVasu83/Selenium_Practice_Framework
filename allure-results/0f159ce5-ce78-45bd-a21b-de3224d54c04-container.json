@@ -1,0 +1,1 @@
+{"uuid":"0f159ce5-ce78-45bd-a21b-de3224d54c04","name":"org.anitha.BaseTest.setUp","children":["08ae2f10-9e81-494f-9257-035903e3158b"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767439221897,"stop":1767439227421}],"afters":[],"start":1767439221897,"stop":1767439227421}

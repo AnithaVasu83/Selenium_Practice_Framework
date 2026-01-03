@@ -4,8 +4,11 @@
     <test name ="Selenium practice Framework" verbose="2" preserve-order="true">
     <classes>
         <class name="org.anitha.BaseTest"/>
-        <class name="org.anitha.WelcomePageTest"/>
+        <!--<class name="org.anitha.WelcomePageTest"/>
         <class name="org.anitha.LoginPageTest"/>
+        <class name="org.anitha.HomeLinkTest"/>
+        <class name="org.anitha.AboutLinkTest"/>-->
+        <class name="org.anitha.ContactUsTest"/>
 
 
     </classes>
